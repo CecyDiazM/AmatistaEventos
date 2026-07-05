@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amatista Eventos - Magia Infantil Increíble</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+
+  <!-- External Libraries -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&family=Material+Icons&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="selection:bg-pink-200 selection:text-indigo-900">
+
+  <header class="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-5xl">
+    <nav class="magical-glass rounded-full px-4 sm:px-6 py-3 flex items-center justify-between shadow-lg">
+      <!-- Brand Logo -->
+      <a href="#inicio" class="flex items-center gap-2 group">
+        <span
+          class="material-icons text-pink-500 animate-bounce group-hover:scale-110 transition-transform">auto_awesome</span>
+        <span class="text-xl sm:text-2xl font-bold tracking-tight text-indigo-950 font-whimsical">Amatista</span>
+      </a>
+
+      <!-- Nav Links (Desktop) -->
+      <div class="hidden md:flex items-center gap-2 bg-indigo-50/50 rounded-full p-1 border border-white">
+        <a href="#inicio"
+          class="nav-link font-medium text-indigo-950 px-5 py-2 rounded-full hover:text-pink-500 transition-all text-sm">Inicio</a>
+        <a href="#eventos"
+          class="nav-link font-medium text-indigo-950 px-5 py-2 rounded-full hover:text-pink-500 transition-all text-sm">Eventos</a>
+        <a href="#testimonios"
+          class="nav-link font-medium text-indigo-950 px-5 py-2 rounded-full hover:text-pink-500 transition-all text-sm">Testimonios</a>
+        <a href="#tutoriales"
+          class="nav-link font-medium text-indigo-950 px-5 py-2 rounded-full hover:text-pink-500 transition-all text-sm">Tutoriales</a>
+      </div>
+
+      <!-- CTA Navigation Buttons -->
+      <div class="flex items-center gap-2">
+        <a href="#contacto" class="bubble-btn-pink px-5 py-2.5 text-xs sm:text-sm font-semibold tracking-wide">
+          Contáctanos
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn"
+          class="md:hidden flex items-center justify-center p-2 rounded-full bg-white/80 text-indigo-950 hover:text-pink-500 shadow-sm">
+          <span class="material-icons">menu</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu Dropdown -->
+    <div id="mobile-menu"
+      class="hidden md:hidden mt-2 magical-glass rounded-3xl p-4 shadow-xl border border-white/50 flex flex-col gap-2">
+      <a href="#inicio"
+        class="mobile-nav-link text-indigo-950 font-semibold py-2 px-4 rounded-xl hover:bg-white/50 hover:text-pink-500 transition-all">Inicio</a>
+      <a href="#eventos"
+        class="mobile-nav-link text-indigo-950 font-semibold py-2 px-4 rounded-xl hover:bg-white/50 hover:text-pink-500 transition-all">Eventos</a>
+      <a href="#testimonios"
+        class="mobile-nav-link text-indigo-950 font-semibold py-2 px-4 rounded-xl hover:bg-white/50 hover:text-pink-500 transition-all">Testimonios</a>
+      <a href="#tutoriales"
+        class="mobile-nav-link text-indigo-950 font-semibold py-2 px-4 rounded-xl hover:bg-white/50 hover:text-pink-500 transition-all">Tutoriales</a>
+    </div>
+  </header>
+
+  <section id="inicio"
+    class="relative min-h-screen flex flex-col justify-center items-center pt-28 px-4 overflow-hidden bg-gradient-to-b from-purple-400 via-pink-200 to-[#F8F4FF]">
+    <!-- Whimsical floating design assets -->
+    <div class="absolute top-20 left-10 w-24 h-24 bg-purple-300/30 rounded-full blur-2xl floating-accent"></div>
+    <div class="absolute bottom-20 right-10 w-32 h-32 bg-pink-300/30 rounded-full blur-2xl floating-accent-delay"></div>
+
+    <!-- Decorative Clouds -->
+    <div class="absolute left-[-10%] top-[30%] opacity-30 floating-accent">
+      <svg width="200" height="120" viewBox="0 0 200 120" fill="white">
+        <path d="M 50 100 A 30 30 0 0 1 80 70 A 40 40 0 0 1 150 70 A 30 30 0 0 1 180 100 Z" />
+      </svg>
+    </div>
+    <div class="absolute right-[-5%] top-[50%] opacity-30 floating-accent-delay">
+      <svg width="180" height="100" viewBox="0 0 180 100" fill="white">
+        <path d="M 40 90 A 25 25 0 0 1 70 65 A 35 35 0 0 1 130 65 A 25 25 0 0 1 160 90 Z" />
+      </svg>
+    </div>
+
+    <div class="max-w-4xl text-center z-10">
+      <!-- Whimsical Badging -->
+      <div
+        class="inline-flex items-center gap-2 bg-white/80 border border-purple-200 rounded-full px-4 py-1.5 mb-6 shadow-sm">
+        <span class="material-icons text-pink-500 text-sm animate-spin" style="animation-duration: 4s;">star</span>
+        <span class="text-xs sm:text-sm font-semibold tracking-wide text-indigo-950">CREAMOS MOMENTOS MÁGICOS</span>
+      </div>
+
+      <!-- Massive Header with Soft Drop Shadows -->
+      <h1
+        class="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-indigo-950 mb-4 font-whimsical leading-tight">
+        Eventos <br>
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-500 drop-shadow-sm">
+          Infantiles Increíbles
+        </span>
+      </h1>
+
+      <p class="text-base sm:text-lg md:text-xl text-indigo-900/80 font-medium max-w-xl mx-auto mb-10">
+        Diseñamos un universo lleno de risas, color y personajes fantásticos para celebrar los días más especiales de
+        tus pequeños.
+      </p>
+
+      <!-- Playful 3D Button -->
+      <div class="mb-14">
+        <button onclick="openBookingModal()"
+          class="bubble-btn-pink px-10 py-5 text-base sm:text-lg font-bold tracking-wide inline-flex items-center gap-3">
+          <span class="material-icons animate-bounce">celebration</span>
+          Reserva tu Fiesta
+        </button>
+      </div>
+
+      <!-- Responsive Category Bubble Links (Direct navigation scroll with custom styles) -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto my-8 px-4">
+        <button onclick="scrollToAndFilter('fiesta')"
+          class="bubble-btn-white p-5 text-sm sm:text-base font-bold text-indigo-950 flex flex-col items-center gap-2">
+          <span class="text-3xl">🥳</span>
+          Fiestas Temáticas
+        </button>
+        <button onclick="scrollToAndFilter('animacion')"
+          class="bubble-btn-white p-5 text-sm sm:text-base font-bold text-indigo-950 flex flex-col items-center gap-2">
+          <span class="text-3xl">🎭</span>
+          Show de Animación
+        </button>
+        <button onclick="scrollToAndFilter('decoracion')"
+          class="bubble-btn-white p-5 text-sm sm:text-base font-bold text-indigo-950 flex flex-col items-center gap-2">
+          <span class="text-3xl">🎈</span>
+          Decoraciones Mágicas
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="eventos" class="relative py-28 px-4 bg-[#F8F4FF]">
+    <!-- Decorative Background Canvas Wrapper -->
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl sm:text-5xl font-bold text-indigo-950 font-whimsical mb-4">Nuestros Servicios Mágicos</h2>
+        <div class="w-24 h-1.5 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full mx-auto"></div>
+        <p class="text-indigo-900/70 font-medium mt-4">Todo lo necesario para que tu fiesta brille por completo</p>
+      </div>
+
+      <!-- Grid of Interactive Service Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Card 1 -->
+        <div data-category="animacion"
+          class="service-card group rounded-3xl p-6 bg-white border-2 border-purple-200 shadow-lg hover:border-pink-300 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col justify-between">
+          <div>
+            <div
+              class="w-16 h-16 rounded-2xl bg-pink-100 flex items-center justify-center text-4xl mb-6 group-hover:scale-110 transition-transform">
+              🤡
+            </div>
+            <h3 class="text-xl font-bold text-indigo-950 font-whimsical mb-3">Shows Infantiles</h3>
+            <p class="text-indigo-900/80 text-sm font-medium leading-relaxed">
+              Payasos mágicos, animadores dinámicos y dinámicas llenas de juego interactivo con los niños.
+            </p>
+          </div>
+          <div class="mt-6 flex justify-between items-center">
+            <span class="text-xs font-bold text-pink-500 tracking-wider uppercase">Desde $150</span>
+            <button onclick="openBookingModal('Shows Infantiles')"
+              class="text-indigo-950 hover:text-pink-500 transition-colors flex items-center gap-1 font-semibold text-sm">
+              Reservar <span class="material-icons text-sm">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div data-category="decoracion"
+          class="service-card group rounded-3xl p-6 bg-white border-2 border-green-200 shadow-lg hover:border-green-300 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col justify-between">
+          <div>
+            <div
+              class="w-16 h-16 rounded-2xl bg-green-100 flex items-center justify-center text-4xl mb-6 group-hover:scale-110 transition-transform">
+              🎈
+            </div>
+            <h3 class="text-xl font-bold text-indigo-950 font-whimsical mb-3">Decoración Temática</h3>
+            <p class="text-indigo-900/80 text-sm font-medium leading-relaxed">
+              Arco de globos, fondos mágicos y mesas decoradas de tu superhéroe o personaje favorito.
+            </p>
+          </div>
+          <div class="mt-6 flex justify-between items-center">
+            <span class="text-xs font-bold text-green-600 tracking-wider uppercase">Desde $220</span>
+            <button onclick="openBookingModal('Decoración Temática')"
+              class="text-indigo-950 hover:text-green-600 transition-colors flex items-center gap-1 font-semibold text-sm">
+              Reservar <span class="material-icons text-sm">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div data-category="fiesta"
+          class="service-card group rounded-3xl p-6 bg-white border-2 border-blue-200 shadow-lg hover:border-blue-300 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col justify-between">
+          <div>
+            <div
+              class="w-16 h-16 rounded-2xl bg-blue-100 flex items-center justify-center text-4xl mb-6 group-hover:scale-110 transition-transform">
+              🎂
+            </div>
+            <h3 class="text-xl font-bold text-indigo-950 font-whimsical mb-3">Catering Mágico</h3>
+            <p class="text-indigo-900/80 text-sm font-medium leading-relaxed">
+              Mesas de dulces temáticas, pasteles artísticos y bocadillos deliciosos que enamoran.
+            </p>
+          </div>
+          <div class="mt-6 flex justify-between items-center">
+            <span class="text-xs font-bold text-blue-600 tracking-wider uppercase">Desde $180</span>
+            <button onclick="openBookingModal('Catering Mágico')"
+              class="text-indigo-950 hover:text-blue-600 transition-colors flex items-center gap-1 font-semibold text-sm">
+              Reservar <span class="material-icons text-sm">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div data-category="animacion"
+          class="service-card group rounded-3xl p-6 bg-white border-2 border-yellow-200 shadow-lg hover:border-yellow-300 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col justify-between">
+          <div>
+            <div
+              class="w-16 h-16 rounded-2xl bg-yellow-100 flex items-center justify-center text-4xl mb-6 group-hover:scale-110 transition-transform">
+              🦄
+            </div>
+            <h3 class="text-xl font-bold text-indigo-950 font-whimsical mb-3">Personajes 3D</h3>
+            <p class="text-indigo-900/80 text-sm font-medium leading-relaxed">
+              Presencia de princesas reales, héroes de acción y botargas mágicas con disfraces de alta calidad.
+            </p>
+          </div>
+          <div class="mt-6 flex justify-between items-center">
+            <span class="text-xs font-bold text-yellow-600 tracking-wider uppercase">Desde $120</span>
+            <button onclick="openBookingModal('Personajes 3D')"
+              class="text-indigo-950 hover:text-yellow-600 transition-colors flex items-center gap-1 font-semibold text-sm">
+              Reservar <span class="material-icons text-sm">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonios"
+    class="relative py-28 px-4 bg-gradient-to-b from-[#F8F4FF] via-purple-50 to-pink-50 overflow-hidden">
+    <!-- Floating bubbles for aesthetic polish -->
+    <div class="absolute left-10 top-20 w-8 h-8 rounded-full bg-pink-300/30 floating-accent"></div>
+    <div class="absolute right-10 bottom-20 w-12 h-12 rounded-full bg-purple-300/30 floating-accent-delay"></div>
+
+    <div class="max-w-4xl mx-auto text-center z-10 relative">
+      <h2 class="text-4xl sm:text-5xl font-bold text-indigo-950 font-whimsical mb-12">Testimonios de Mamás y Papás</h2>
+
+      <!-- Testimonial Slider Card Wrapper -->
+      <div
+        class="magical-glass rounded-[2rem] p-8 md:p-12 shadow-xl border border-white/80 relative flex items-center justify-center min-h-[250px] max-w-3xl mx-auto">
+
+        <!-- Left Control Button -->
+        <button onclick="prevTestimonial()"
+          class="absolute left-2 md:left-4 top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-white rounded-full flex items-center justify-center text-pink-500 shadow-md hover:scale-110 active:scale-95 transition-transform">
+          <span class="material-icons">chevron_left</span>
+        </button>
+
+        <!-- Dynamic Content Container -->
+        <div id="testimonial-container"
+          class="transition-opacity duration-300 opacity-100 flex flex-col justify-center max-w-[80%] mx-auto">
+          <span class="text-5xl text-purple-300 leading-none font-serif mb-4">“</span>
+          <p id="testimonial-text"
+            class="text-base sm:text-lg md:text-xl text-indigo-950 font-medium leading-relaxed italic mb-6">
+            "¡El mejor cumpleaños! Los animadores súper dedicados y la decoración impecable. A los niños les encantó."
+          </p>
+          <h4 id="testimonial-author" class="text-sm font-bold uppercase tracking-wider text-pink-500">
+            - Marcela Gutiérrez
+          </h4>
+        </div>
+
+        <!-- Right Control Button -->
+        <button onclick="nextTestimonial()"
+          class="absolute right-2 md:right-4 top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-white rounded-full flex items-center justify-center text-pink-500 shadow-md hover:scale-110 active:scale-95 transition-transform">
+          <span class="material-icons">chevron_right</span>
+        </button>
+      </div>
+
+      <!-- Indicator Dots -->
+      <div class="flex justify-center gap-2 mt-8">
+        <div class="slider-dot w-3 h-3 rounded-full bg-purple-500 cursor-pointer" onclick="goToTestimonial(0)"></div>
+        <div class="slider-dot w-3 h-3 rounded-full bg-purple-200 cursor-pointer" onclick="goToTestimonial(1)"></div>
+        <div class="slider-dot w-3 h-3 rounded-full bg-purple-200 cursor-pointer" onclick="goToTestimonial(2)"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tutoriales" class="py-28 px-4 bg-[#F8F4FF]">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl sm:text-5xl font-bold text-indigo-950 font-whimsical mb-4">Tutoriales Mágicos</h2>
+        <div class="w-24 h-1.5 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full mx-auto"></div>
+        <p class="text-indigo-900/70 font-medium mt-4">Aprende de forma interactiva a decorar e innovar tus fiestas</p>
+      </div>
+
+      <!-- Highly Polished Interaction Dashboard (Mini-YouTube Container) -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+
+        <!-- Left: Premium Interactive Player Frame -->
+        <div
+          class="lg:col-span-2 magical-glass rounded-[2.5rem] p-4 sm:p-6 shadow-xl border border-white/80 overflow-hidden">
+          <div
+            class="relative rounded-[1.5rem] bg-indigo-950 aspect-video flex flex-col items-center justify-center text-white overflow-hidden shadow-inner group">
+
+            <!-- Canvas Renderer representing magical floating elements in video -->
+            <canvas id="video-canvas" class="absolute inset-0 w-full h-full pointer-events-none opacity-80"></canvas>
+
+            <!-- Dark overlay on pause -->
+            <div id="video-overlay"
+              class="absolute inset-0 bg-indigo-950/40 group-hover:bg-indigo-950/30 transition-all duration-300"></div>
+
+            <!-- Sparkles and Whimsical Icons centered -->
+            <div class="z-10 text-center flex flex-col items-center">
+              <button id="video-play-btn"
+                class="w-20 h-20 rounded-full bg-white text-pink-500 flex items-center justify-center shadow-lg hover:scale-110 active:scale-95 transition-transform z-20">
+                <span id="video-play-icon" class="material-icons text-4xl pl-1">play_arrow</span>
+              </button>
+              <span id="video-center-title"
+                class="mt-4 font-whimsical tracking-wide text-white/90 font-medium drop-shadow-md hidden sm:block">Cómo
+                armar un arco de globos básico</span>
+            </div>
+
+            <!-- Progress Bar Controller Overlay -->
+            <div class="absolute bottom-4 left-4 right-4 z-20 flex flex-col gap-2">
+              <!-- Custom simulated scrub bar -->
+              <div id="video-scrub-bar"
+                class="w-full h-1.5 bg-white/30 rounded-full overflow-hidden cursor-pointer relative">
+                <div id="video-progress"
+                  class="absolute left-0 top-0 bottom-0 w-0 bg-pink-500 transition-all duration-300"></div>
+              </div>
+              <!-- Player status details -->
+              <div class="flex items-center justify-between text-xs font-semibold text-white/80">
+                <span id="video-timer">0:00 / 4:32</span>
+                <span class="bg-indigo-900/80 rounded-full px-2.5 py-0.5">Amatista TV</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Under-player Information block -->
+          <div class="mt-6 px-2">
+            <div class="flex items-center gap-2 text-pink-500 font-bold text-sm mb-1 uppercase tracking-wide">
+              <span class="material-icons text-base">video_library</span>
+              <span>Reproduciendo Ahora</span>
+            </div>
+            <h3 id="player-active-title" class="text-2xl font-bold text-indigo-950 font-whimsical mb-3">
+              Cómo armar un arco de globos básico
+            </h3>
+            <p id="player-active-desc" class="text-indigo-900/80 text-sm font-medium leading-relaxed">
+              Aprende el secreto de los profesionales para crear arcos de globos espectaculares con materiales sencillos
+              y accesibles.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Playlist Navigation -->
+        <div class="flex flex-col gap-4">
+          <h4 class="text-lg font-bold text-indigo-950 font-whimsical mb-2 px-2 flex items-center gap-2">
+            <span class="material-icons text-purple-500">playlist_play</span>
+            <span>Lista de Tutoriales</span>
+          </h4>
+
+          <!-- Playlist Item 0 -->
+          <button onclick="selectVideo(0)" id="playlist-item-0"
+            class="playlist-btn w-full text-left p-4 rounded-3xl bg-white border-2 border-purple-200 shadow-sm hover:shadow-md transition-all flex items-center gap-4 group">
+            <div
+              class="w-12 h-12 rounded-2xl bg-pink-100 flex-shrink-0 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+              🎈
+            </div>
+            <div>
+              <h5 class="font-bold text-indigo-950 font-whimsical text-sm line-clamp-1">Cómo armar un arco de globos
+                básico</h5>
+              <span class="text-xs font-semibold text-purple-500">Duración: 4:32</span>
+            </div>
+          </button>
+
+          <!-- Playlist Item 1 -->
+          <button onclick="selectVideo(1)" id="playlist-item-1"
+            class="playlist-btn w-full text-left p-4 rounded-3xl bg-white/50 border-2 border-transparent hover:border-purple-200 shadow-sm hover:shadow-md transition-all flex items-center gap-4 group">
+            <div
+              class="w-12 h-12 rounded-2xl bg-yellow-100 flex-shrink-0 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+              ✨
+            </div>
+            <div>
+              <h5 class="font-bold text-indigo-950 font-whimsical text-sm line-clamp-1">Tips de animación infantil en
+                casa</h5>
+              <span class="text-xs font-semibold text-purple-500">Duración: 5:15</span>
+            </div>
+          </button>
+
+          <!-- Playlist Item 2 -->
+          <button onclick="selectVideo(2)" id="playlist-item-2"
+            class="playlist-btn w-full text-left p-4 rounded-3xl bg-white/50 border-2 border-transparent hover:border-purple-200 shadow-sm hover:shadow-md transition-all flex items-center gap-4 group">
+            <div
+              class="w-12 h-12 rounded-2xl bg-blue-100 flex-shrink-0 flex items-center justify-center text-xl group-hover:scale-110 transition-transform">
+              🎉
+            </div>
+            <div>
+              <h5 class="font-bold text-indigo-950 font-whimsical text-sm line-clamp-1">Decoración exprés con
+                serpentinas</h5>
+              <span class="text-xs font-semibold text-purple-500">Duración: 3:45</span>
+            </div>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto"
+    class="relative bg-gradient-to-b from-[#F8F4FF] to-purple-800 text-white py-24 px-4 overflow-hidden">
+
+    <!-- Whimsical floating sparkles on bottom footer wrapper -->
+    <div class="absolute left-1/4 bottom-10 w-2 h-2 bg-yellow-300 rounded-full animate-ping"></div>
+    <div class="absolute right-1/4 top-10 w-2 h-2 bg-pink-300 rounded-full animate-ping"></div>
+
+    <div class="max-w-4xl mx-auto text-center z-10 relative">
+      <h2 class="text-4xl sm:text-5xl font-bold font-whimsical mb-6">¿Hablamos?</h2>
+      <p class="text-purple-200 font-medium max-w-lg mx-auto mb-12">
+        Haz clic en cualquiera de nuestros canales oficiales para cotizar tu evento ideal. ¡Nos encanta cumplir
+        fantasías y deseos!
+      </p>
+
+      <!-- Floating high-fidelity social channel links -->
+      <div class="flex flex-wrap items-center justify-center gap-6 mb-16">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/#" target="_blank"
+          class="bubble-btn-white px-8 py-4 flex items-center gap-3 hover:-translate-y-1 hover:shadow-xl transition-all">
+          <span class="text-2xl text-green-500 flex items-center justify-center">
+            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+              <path
+                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.725 1.451 5.436 0 9.86-4.42 9.864-9.858.002-2.634-1.023-5.11-2.885-6.974-1.862-1.864-4.339-2.89-6.976-2.891-5.441 0-9.865 4.424-9.869 9.862-.001 1.625.431 3.211 1.25 4.606l-.993 3.626 3.71-.973zm11.238-6.17c-.3-.15-1.772-.875-2.046-.975-.276-.1-.477-.15-.677.15-.2.3-.777.975-.951 1.174-.176.2-.351.224-.651.074-2.022-.973-3.235-2.228-4.234-3.948-.266-.456.265-.423.76-.1.446.29.5.34.75.05.25-.3.625-.724.8-.974.174-.25.088-.475-.037-.625-.125-.15-1.075-2.59-1.472-3.554-.388-.934-.783-.807-1.073-.822-.276-.013-.591-.015-.907-.015-.315 0-.828.118-1.26.588-.432.47-1.65 1.611-1.65 3.928 0 2.317 1.685 4.561 1.92 4.881.235.32 3.316 5.064 8.034 7.1 1.122.484 2.0.774 2.682.99.113.352.813.218 1.132.17.653-.1 1.771-.724 2.022-1.424.251-.7.251-1.3.176-1.425-.075-.125-.275-.2-.575-.35z" />
+            </svg>
+          </span>
+          <span class="font-bold">WhatsApp</span>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/#" target="_blank"
+          class="bubble-btn-white px-8 py-4 flex items-center gap-3 hover:-translate-y-1 hover:shadow-xl transition-all">
+          <span class="text-2xl text-pink-500 flex items-center justify-center">
+            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+            </svg>
+          </span>
+          <span class="font-bold">Instagram</span>
+        </a>
+
+        <!-- Email -->
+        <a href="mailto:hola@amatistaeventos.com"
+          class="bubble-btn-white px-8 py-4 flex items-center gap-3 hover:-translate-y-1 hover:shadow-xl transition-all">
+          <span class="text-2xl text-purple-600 flex items-center justify-center">
+            <span class="material-icons text-3xl">mail</span>
+          </span>
+          <span class="font-bold">Email</span>
+        </a>
+      </div>
+
+      <!-- Footer copyright details -->
+      <div
+        class="border-t border-white/20 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-purple-200 font-medium">
+        <span class="font-whimsical tracking-wide text-base">Amatista Eventos</span>
+        <span>© 2026 Amatista Eventos. Creado con amor e ingeniería.</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Custom Booking Modal (Avoids native alert window) -->
+  <div id="booking-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4">
+    <!-- Overlay backdrop -->
+    <div onclick="closeBookingModal()" class="absolute inset-0 bg-indigo-950/50 backdrop-filter blur-sm"></div>
+
+    <!-- Modal Content Card -->
+    <div
+      class="magical-glass max-w-lg w-full rounded-[2.5rem] p-8 shadow-2xl relative border-2 border-white/80 z-10 transform scale-95 transition-all duration-300"
+      id="modal-card">
+      <button onclick="closeBookingModal()"
+        class="absolute right-6 top-6 w-10 h-10 rounded-full bg-white/80 shadow-md text-indigo-950 flex items-center justify-center hover:scale-110 active:scale-95 transition-transform">
+        <span class="material-icons">close</span>
+      </button>
+
+      <div class="text-center mb-6">
+        <span class="text-5xl">✨</span>
+        <h3 class="text-3xl font-bold font-whimsical text-indigo-950 mt-2">Reserva tu Fiesta Mágica</h3>
+        <p class="text-sm font-semibold text-purple-600 mt-1">Hada de los Eventos te contactará de inmediato</p>
+      </div>
+
+      <form id="booking-form" onsubmit="handleFormSubmit(event)" class="flex flex-col gap-4">
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-indigo-950 mb-1 pl-2">Tu Nombre</label>
+          <input type="text" required placeholder="Ej. Natalia Gómez"
+            class="w-full px-5 py-3 rounded-2xl bg-white border border-purple-200 text-indigo-950 placeholder-indigo-900/40 focus:outline-none focus:ring-2 focus:ring-pink-500 font-medium text-sm">
+        </div>
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-indigo-950 mb-1 pl-2">Servicio
+            Solicitado</label>
+          <select id="modal-service-select"
+            class="w-full px-5 py-3 rounded-2xl bg-white border border-purple-200 text-indigo-950 focus:outline-none focus:ring-2 focus:ring-pink-500 font-medium text-sm appearance-none">
+            <option value="Servicio General">Plan general personalizado</option>
+            <option value="Shows Infantiles">Shows Infantiles</option>
+            <option value="Decoración Temática">Decoración Temática</option>
+            <option value="Catering Mágico">Catering Mágico</option>
+            <option value="Personajes 3D">Personajes 3D</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-indigo-950 mb-1 pl-2">Teléfono de
+            Contacto</label>
+          <input type="tel" required placeholder="Ej. +56 9 1234 5678"
+            class="w-full px-5 py-3 rounded-2xl bg-white border border-purple-200 text-indigo-950 placeholder-indigo-900/40 focus:outline-none focus:ring-2 focus:ring-pink-500 font-medium text-sm">
+        </div>
+        <button type="submit" class="bubble-btn-pink w-full py-4 text-base font-bold tracking-wide mt-2">
+          ¡Enviar Solicitud Mágica!
+        </button>
+      </form>
+
+      <!-- Success message wrapper -->
+      <div id="booking-success" class="hidden text-center py-8">
+        <span class="text-6xl animate-bounce inline-block">🎉</span>
+        <h4 class="text-2xl font-bold font-whimsical text-indigo-950 mt-4">¡Mensaje Enviado con Éxito!</h4>
+        <p class="text-sm font-medium text-indigo-900/80 mt-2 max-w-xs mx-auto">
+          Nuestra Hada de los Eventos revisará tus datos y te enviará una cotización mágica en breve.
+        </p>
+        <button onclick="closeBookingModal()" class="bubble-btn-purple px-6 py-3 mt-6 text-sm font-bold">
+          Genial, gracias!
+        </button>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>
